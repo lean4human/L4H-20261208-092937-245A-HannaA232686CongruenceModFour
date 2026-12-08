@@ -24,6 +24,30 @@
           "value": "这条猜想给出了指数生成函数系数的统一整除界。前一项为 14，因此起始下标 4 无法再降低。"
         }
       },
+      "review": {
+        "boundary_cases": "The OEIS expansion gives a(0)=1, a(3)=14 and a(4)=196. Integrality holds at every index. The universal modulo 4 tail includes n=4, and a(3)=14 shows its sharp threshold.",
+        "correspondence": {
+          "conclusion": "The normalized formal solution exists uniquely, has integral exponential coefficients in all degrees, and its coefficients at every index n≥4 are divisible by 4.",
+          "correspondence": "The English and Chinese publication text and the pinned frozen target encode the same normalization, equation, factorial coefficient and inclusive threshold.",
+          "definitions": "The %N equation is A′(x)=A(xA′(x))². The %e example fixes A(0)=1 and identifies the factorial normalization. The %O offset starts at zero.",
+          "hypotheses": "Use rational formal series with unit constant coefficient and formal substitution by xA′(x), whose constant coefficient is zero.",
+          "reviewer": "site-review-je5eI-FVXC9MJ9So4HYCk4JxqLUA_MuGSOTcK7TcRt4",
+          "scope": "The target is the full second COMMENTS congruence. The first congruence starts at index 2 with modulus 2. The powers-of-two family starts at k=3 and only reaches n≥5, and the even-index assertion fixes a different residue.",
+          "source_statement": "OEIS A232686 revision 16, second assertion after %C CONJECTURES: a(n) == 0 (mod 2^2) for n>=4."
+        },
+        "dependencies": "The exact target imports Mathlib formal derivative, substitution and factorial. The complete adapter uses the fixed TrureTuring result for the coefficient witness and modulo 4 conclusion, and the coefficient contraction API for the unique normalized solution.",
+        "domains": "A is a rational formal power series. The index n is a natural number starting at zero, and the coefficient witness has type ℕ → ℤ.",
+        "evidence": {
+          "audit_sha256": "fdb64b19e9d21869e44c34f55102989d30e040a7de27c5ef02dd3c4080de7110",
+          "owner_pull_request": 1,
+          "proposal_sha256": "1015ccf3b5e3e9f4d173e509dc4dc4874624d8fd06fdaa9408b036ecc82cc20d"
+        },
+        "nonvacuity": "The coefficient through degree n on the right uses only coefficients of A through degree n, since the inner series has a factor X. Formal integration and A(0)=1 therefore give a unique fixed point. The independently compiled solution proves existence and uniqueness.",
+        "preparer": "site-publication-c262988aa246e35ec28513dcbab59e315f9da14c",
+        "reviewer": "site-review-je5eI-FVXC9MJ9So4HYCk4JxqLUA_MuGSOTcK7TcRt4",
+        "source_sha256": "7a9236516c03b278e3c421bde1d4faaeea2e1a9e94eb7e386d993e5700446c4d",
+        "target_digest": "9d2c035cf8d1e70bffc62599a49d3f096508a5fe145f1634c8115c730a87fbbc"
+      },
       "source": {
         "authors": [
           "Paul D. Hanna"
@@ -34,7 +58,7 @@
         "revision": "c262988aa246e35ec28513dcbab59e315f9da14c",
         "sha256": "7a9236516c03b278e3c421bde1d4faaeea2e1a9e94eb7e386d993e5700446c4d"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "9d2c035cf8d1e70bffc62599a49d3f096508a5fe145f1634c8115c730a87fbbc"
     }
   }
