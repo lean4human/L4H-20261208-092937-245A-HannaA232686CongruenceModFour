@@ -1,0 +1,49 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The OEIS expansion gives a(0)=1, a(3)=14 and a(4)=196. Integrality holds at every index. The universal modulo 4 tail includes n=4, and a(3)=14 shows its sharp threshold.",
+      "clause": "normalized-egf",
+      "conclusion": "The formal power series equation literally matches %N, and the unique normalized solution is supplied by the first conjunct of wishpool_target_prop.",
+      "definitions": "The term xA′(x) is substituted into the full outer A before squaring. The normalization is the constant term shown in %e.",
+      "dependencies": "The exact target imports Mathlib formal derivative, substitution and factorial. The complete adapter uses the fixed TrureTuring result for the coefficient witness and modulo 4 conclusion, and the coefficient contraction API for the unique normalized solution.",
+      "hypotheses": "A(0)=1. The factor X guarantees zero constant coefficient of the inner series.",
+      "nonvacuity": "The coefficient through degree n on the right uses only coefficients of A through degree n, since the inner series has a factor X. Formal integration and A(0)=1 therefore give a unique fixed point. The independently compiled solution proves existence and uniqueness.",
+      "quantifiers": "There exists exactly one A over ℚ with the source normalization and equation.",
+      "scope_and_credit": "OEIS A232686 revision 16, %N and the first %e expansion.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The OEIS expansion gives a(0)=1, a(3)=14 and a(4)=196. Integrality holds at every index. The universal modulo 4 tail includes n=4, and a(3)=14 shows its sharp threshold.",
+      "clause": "integer-exponential-coefficients",
+      "conclusion": "All factorial-normalized coefficients lie in ℤ.",
+      "definitions": "The nth EGF coefficient equals n! times the ordinary coefficient of x^n, using the canonical ℤ → ℚ map.",
+      "dependencies": "The exact target imports Mathlib formal derivative, substitution and factorial. The complete adapter uses the fixed TrureTuring result for the coefficient witness and modulo 4 conclusion, and the coefficient contraction API for the unique normalized solution.",
+      "hypotheses": "The coefficient assertion is conditioned on the normalized formal equation.",
+      "nonvacuity": "The coefficient through degree n on the right uses only coefficients of A through degree n, since the inner series has a factor X. Formal integration and A(0)=1 therefore give a unique fixed point. The independently compiled solution proves existence and uniqueness.",
+      "quantifiers": "For every normalized A there is one integer sequence witnessing the equality at every n ∈ ℕ.",
+      "scope_and_credit": "OEIS A232686 revision 16, %N, %e and %O. This integrality is explicit in the Lean conclusion.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The OEIS expansion gives a(0)=1, a(3)=14 and a(4)=196. Integrality holds at every index. The universal modulo 4 tail includes n=4, and a(3)=14 shows its sharp threshold.",
+      "clause": "modulo-four-tail",
+      "conclusion": "The modulus is four and the lower endpoint is four, inclusive.",
+      "definitions": "An integer is congruent to zero modulo four exactly when (4 : ℤ) divides it.",
+      "dependencies": "The exact target imports Mathlib formal derivative, substitution and factorial. The complete adapter uses the fixed TrureTuring result for the coefficient witness and modulo 4 conclusion, and the coefficient contraction API for the unique normalized solution.",
+      "hypotheses": "Use the same integer coefficient sequence of the unique normalized rational solution.",
+      "nonvacuity": "The coefficient through degree n on the right uses only coefficients of A through degree n, since the inner series has a factor X. Formal integration and A(0)=1 therefore give a unique fixed point. The independently compiled solution proves existence and uniqueness.",
+      "quantifiers": "Every natural n with 4 ≤ n is included.",
+      "scope_and_credit": "Paul D. Hanna, OEIS A232686 revision 16, second %C congruence. The modulo 2, general-power and even-index assertions have different scopes.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "1015ccf3b5e3e9f4d173e509dc4dc4874624d8fd06fdaa9408b036ecc82cc20d",
+  "repository": "lean4human/L4H-20261208-092937-245A-HannaA232686CongruenceModFour",
+  "reviewer_operation": "site-review-je5eI-FVXC9MJ9So4HYCk4JxqLUA_MuGSOTcK7TcRt4",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The pinned OEIS revision identifies this independent tail conjecture precisely. The exact frozen manuscript and Lean file retain the formal differential equation from %N, the normalized constant term and factorial coefficients from %e, the zero-based index from %O, and the full second %C clause. The reviewed solution proves that the series exists uniquely and projects the fixed TrureTuring theorem to its modulo 4 tail with the same all-index integer witness. OEIS history credits Paul D. Hanna as proposer.",
+  "source_digest": "7a9236516c03b278e3c421bde1d4faaeea2e1a9e94eb7e386d993e5700446c4d",
+  "target_id": "proposition"
+}
