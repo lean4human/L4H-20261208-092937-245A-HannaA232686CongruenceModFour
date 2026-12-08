@@ -9,5 +9,33 @@
   "harness_revision": "e23bd358a985e46c85333ec5d51cdba90b7c58e2",
   "repository": "lean4human/L4H-20261208-092937-245A-HannaA232686CongruenceModFour",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $A(x)$ be the unique rational formal power series with $A(0)=1$ that satisfies\n\n$$\nA'(x)=\\bigl(A(xA'(x))\\bigr)^2.\n$$\n\nFor $n\\geq 0$, put $a(n)=n!\\,[x^n]A(x)$. Prove that these coefficients are integers and that\n\n$$\na(n)\\equiv 0\\pmod{4}\\qquad\\text{for every }n\\geq 4.\n$$",
+          "title": "Hanna’s modulo 4 conjecture for OEIS A232686",
+          "value": "The conjecture gives a uniform divisibility bound on the coefficients of the exponential generating function. The cutoff is sharp because the preceding term is 14."
+        },
+        "zh": {
+          "statement": "设 $A(x)$ 是满足 $A(0)=1$ 和下式的唯一有理系数形式幂级数。\n\n$$\nA'(x)=\\bigl(A(xA'(x))\\bigr)^2.\n$$\n\n对 $n\\geq 0$，令 $a(n)=n!\\,[x^n]A(x)$。证明这些系数都是整数，且\n\n$$\na(n)\\equiv 0\\pmod{4}\\qquad\\text{对所有 }n\\geq 4.\n$$",
+          "title": "Hanna 的 OEIS A232686 模 4 同余猜想",
+          "value": "这条猜想给出了指数生成函数系数的统一整除界。前一项为 14，因此起始下标 4 无法再降低。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Paul D. Hanna"
+        ],
+        "locator": "Revision 16, second congruence in COMMENTS (%C), \"a(n) == 0 (mod 2^2) for n>=4.\" NAME (%N) gives the equation, EXAMPLE (%e) gives the initial term, and OFFSET (%O) starts the sequence at 0.",
+        "path": "README.md",
+        "prior_credit": "Paul D. Hanna posed the conjecture in OEIS A232686. TrureTuring’s formal proof is D5.S1.Recurrence.Residue.HannaA232686Congruences.result at 319003fd4fb142c40fd66dcc33ac1295944461b1. It gives integrality at every index and divisibility by four from index four onward.",
+        "revision": "c262988aa246e35ec28513dcbab59e315f9da14c",
+        "sha256": "7a9236516c03b278e3c421bde1d4faaeea2e1a9e94eb7e386d993e5700446c4d"
+      },
+      "state": "preparing",
+      "target_digest": "9d2c035cf8d1e70bffc62599a49d3f096508a5fe145f1634c8115c730a87fbbc"
+    }
+  }
 }
